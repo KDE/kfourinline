@@ -6,21 +6,22 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kfourinline\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-28 00:39+0000\n"
-"PO-Revision-Date: 2024-05-28 10:31+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 24.02.2\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Lokalize 24.02.2\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -103,7 +104,7 @@ msgstr "Viegla spēle"
 #, kde-format
 msgctxt "@action:button quick start - player versus AI level normal"
 msgid "Normal Game"
-msgstr "Normāla spēle"
+msgstr "Parasta spēle"
 
 #: displayintro.cpp:136
 #, kde-format
@@ -466,7 +467,7 @@ msgstr "Tīkla statuss: jūs esat PĀRVALDNIEKS"
 #: kgamedialogconfig.cpp:201
 #, kde-format
 msgid "Network status: You are connected"
-msgstr "Tīkla statuss: jūs esat savienojies"
+msgstr "Tīkla statuss: savienojums izveidots"
 
 #: kwin4.cpp:75
 #, kde-format
@@ -591,7 +592,7 @@ msgstr "Ar sarkanajiem jāspēlē attālinātajam spēlētājam"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: label, entry (port), group (Parameter)
 #: kwin4.kcfg:10
@@ -879,7 +880,6 @@ msgstr "Bk"
 #~ msgstr "&Tīkla konfigurācija..."
 
 #, fuzzy
-#~| msgid "Red Plays With"
 #~ msgid "%1 Plays With"
 #~ msgstr "Sarkanais spēlē ar"
 
