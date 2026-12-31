@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kfourinline\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-28 00:39+0000\n"
-"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -580,13 +580,13 @@ msgstr "Tīkla konfigurācija"
 #, kde-format
 msgctxt "@option:radio"
 msgid "Black should be played by remote player"
-msgstr "Ar melnajiem jāspēlē attālinātajam spēlētājam"
+msgstr "Ar melnajiem jāspēlē attālajam spēlētājam"
 
 #: kwin4.cpp:691
 #, kde-format
 msgctxt "@option:radio"
 msgid "Red should be played by remote player"
-msgstr "Ar sarkanajiem jāspēlē attālinātajam spēlētājam"
+msgstr "Ar sarkanajiem jāspēlē attālajam spēlētājam"
 
 #: kwin4.cpp:788
 #, kde-format
